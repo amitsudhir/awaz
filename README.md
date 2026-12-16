@@ -1,5 +1,7 @@
 # Awaz
 
+**Live:** https://awaztrim.vercel.app
+
 A private, browser-based audio silence remover. Detect quiet sections, adjust the threshold and minimum duration, preview the result and export audio locally.
 
 ## Run locally
